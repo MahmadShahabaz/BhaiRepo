@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Vercel & build artifacts
+.vercel/
+dist/
+.asset-review/
+/portfolio_assets/*
+!/portfolio_assets/Mahamad_Riyaz_Resume.pdf
+!/portfolio_assets/myphoto.png
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backups and temporary files
+portfolio_assets/*_orig.*

@@ -1,0 +1,33 @@
+# Mahamad Riyaz
+
+> Portfolio of Mahamad Riyaz, a Civil Engineering diploma student specializing in AutoCAD, Autodesk Revit, BIM modeling, architectural drafting, residential planning, and 3D visualization.
+
+## About
+
+Civil Engineering diploma student with hands-on experience in architectural drafting, 3D BIM modeling, and residential site planning using AutoCAD, Revit, and 3ds Max. Skilled at translating design briefs into accurate floor plans, elevations, and photorealistic 3D visualizations, with a working foundation in C programming, HTML, and office productivity tools. Seeking an entry-level role in civil design, BIM modeling, or CAD drafting.
+
+## Education
+
+- Diploma in Civil Engineering, Department of Technical Education (DTE), Karnataka. Expected 2027.
+- Karnataka State Board, Karnataka. Class XII (2021) and Class X (2019).
+
+## Academic Projects
+
+- **Planning, Elevation & 3D Visualization of a G+2 Residential Building** (AutoCAD). Developed complete architectural floor plans, elevations, and a detailed 3D model for a modern G+2 residential building using AutoCAD.
+- **Site Planning & 3D Modeling of a Residential Complex** (AutoCAD). Planned and modeled a multi-unit residential complex, integrating individual building design with external site development.
+- **Smart Residential Township Modeling** (Autodesk Revit). Developed a BIM-based 3D model of a residential township, coordinating structures with surrounding infrastructure.
+- **BIM-Based Design & Visualization of a Modern G+2 Residential Building** (Autodesk Revit, BIM). Developed a detailed parametric BIM model of a modern G+2 residential building.
+
+## Technical Skills
+
+- CAD and BIM Software: AutoCAD, Autodesk Revit, 3ds Max
+- Civil Engineering and Design: Architectural Drafting, Floor Planning, Architectural Elevations, 3D Visualization, BIM Modeling, Site Planning, Landscape Planning
+- Programming: C Programming, HTML, Core Java (Basics)
+- Productivity Tools: Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Microsoft Access, Tally Prime, Kannada Nudi
+
+## Contact
+
+- Email: mahamadriyaz@gmail.com
+- Phone: +91 7406003740
+- Location: Naikal, Karnataka – 585319, India
+- [Resume](portfolio_assets/Mahamad_Riyaz_Resume.pdf)

@@ -1,0 +1,5 @@
+/portfolio_assets/*
+!/portfolio_assets/Mahamad_Riyaz_Resume.pdf
+!/portfolio_assets/myphoto.png
+/.asset-review/
+/dist/

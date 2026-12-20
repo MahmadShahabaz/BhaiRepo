@@ -1,0 +1,32 @@
+{
+  "name": "mahamad-riyaz-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Mahamad Riyaz, a Civil Engineering diploma student specializing in AutoCAD, Autodesk Revit, BIM modeling, architectural drafting, residential planning, and 3D visualization.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "node build.js",
+    "preserve": "npm run build",
+    "serve": "npx http-server dist -a 127.0.0.1 -p 3000",
+    "validate": "node -c script.js && node -c project-viewer.js && node -c build.js && node -c api/submit.js",
+    "test": "npm run validate"
+  },
+  "keywords": [
+    "Mahamad Riyaz",
+    "Civil Engineering",
+    "CAD",
+    "BIM",
+    "AutoCAD",
+    "Autodesk Revit",
+    "architectural drafting",
+    "residential planning",
+    "3D visualization"
+  ],
+  "author": "Mahamad Riyaz <mahamadriyaz@gmail.com>",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}

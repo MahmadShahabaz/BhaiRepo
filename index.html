@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahamad Riyaz | Civil Engineering, CAD &amp; BIM Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Mahamad Riyaz, a Civil Engineering diploma student specializing in AutoCAD, Autodesk Revit, BIM modeling, architectural drafting, residential planning, and 3D visualization.">
+    <meta name="keywords"
+        content="Mahamad Riyaz, Civil Engineering, CAD, BIM, AutoCAD, Autodesk Revit, architectural drafting, residential planning, 3D visualization">
+    <meta name="author" content="Mahamad Riyaz">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#030014">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Mahamad Riyaz | Civil Engineering, CAD &amp; BIM Portfolio">
+    <meta property="og:description"
+        content="Portfolio of Mahamad Riyaz, a Civil Engineering diploma student specializing in AutoCAD, Autodesk Revit, BIM modeling, architectural drafting, residential planning, and 3D visualization.">
+    <meta property="og:site_name" content="Mahamad Riyaz">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mahamad Riyaz | Civil Engineering, CAD &amp; BIM Portfolio">
+    <meta name="twitter:description"
+        content="Portfolio of Mahamad Riyaz, a Civil Engineering diploma student specializing in AutoCAD, Autodesk Revit, BIM modeling, architectural drafting, residential planning, and 3D visualization.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/valorant">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project-viewer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- ── Floating Navbar ── -->
+    <nav class="site-nav" id="siteNav">
+        <div class="nav-pill">
+            <span class="nav-indicator" id="navIndicator"></span>
+            <a href="#home" class="nav-link active" data-section="home">
+                <i class="fa-solid fa-house nav-icon"></i>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="#about" class="nav-link" data-section="about">
+                <i class="fa-solid fa-user nav-icon"></i>
+                <span class="nav-label">About</span>
+            </a>
+            <a href="#experience" class="nav-link" data-section="experience">
+                <i class="fa-solid fa-briefcase nav-icon"></i>
+                <span class="nav-label">Education</span>
+            </a>
+            <a href="#projects" class="nav-link" data-section="projects">
+                <i class="fa-solid fa-code nav-icon"></i>
+                <span class="nav-label">Projects</span>
+            </a>
+            <a href="#skills" class="nav-link" data-section="skills">
+                <i class="fa-solid fa-layer-group nav-icon"></i>
+                <span class="nav-label">Skills</span>
+            </a>
+            <a href="#certifications" class="nav-link" data-section="certifications">
+                <i class="fa-solid fa-award nav-icon"></i>
+                <span class="nav-label">Certs</span>
+            </a>
+            <a href="#profiles" class="nav-link" data-section="profiles">
+                <i class="fa-solid fa-globe nav-icon"></i>
+                <span class="nav-label">Languages</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <i class="fa-solid fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ── Preloader: Boot Sequence ── -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-particles" id="preloaderParticles"></div>
+
+        <!-- Branding -->
+        <div class="preloader-brand">
+            <div class="preloader-brand-main">
+                <span class="preloader-brand-name">Mahamad</span><span class="preloader-brand-accent">Riyaz</span>
+            </div>
+            <div class="preloader-brand-subtitle">
+                <span class="subtitle-line"></span>
+                <span>Personal Portfolio</span>
+                <span class="subtitle-line"></span>
+            </div>
+        </div>
+
+        <!-- Sleek Loading Bar -->
+        <div class="preloader-sleek-track">
+            <div class="preloader-sleek-fill" id="preloaderSleekFill"></div>
+        </div>
+
+        <!-- Cycling Tagline -->
+        <div class="preloader-tagline">
+            <span class="tagline-word" style="--w:0">Plan.</span>
+            <span class="tagline-word" style="--w:1">Design.</span>
+            <span class="tagline-word" style="--w:2">Draft.</span>
+            <span class="tagline-word" style="--w:3">Model.</span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="background-container">
+        <canvas id="bg-canvas"></canvas>
+
+    </div>
+
+    <main class="hero" id="home">
+
+        <div class="floating-icon icon-top-left">
+            <i class="fa-solid fa-code"></i>
+        </div>
+        <div class="floating-icon icon-top-right">
+            <i class="fa-solid fa-brain"></i>
+        </div>
+        <div class="floating-icon icon-bottom-left">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div class="floating-icon icon-bottom-right">
+            <i class="fa-regular fa-lightbulb"></i>
+        </div>
+
+        <div class="content-wrapper">
+            <p class="sub-title">Civil Engineering Diploma Student</p>
+            <h1 class="main-title">
+                <span class="sr-only">Mahamad Riyaz | Civil Engineering, CAD &amp; BIM Portfolio</span>
+                <span class="purple-text" id="typing-text" aria-hidden="true">DESIGNER</span>
+            </h1>
+            <p class="year">Mahamad Riyaz | CAD Designer · BIM Modeler · Architectural Drafting</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-resume">Let's Connect</a>
+                <a href="javascript:void(0)" id="openResumeBtn" class="btn-resume">View Resume</a>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <section class="about-section" id="about">
+        <div class="glass-card scroll-reveal">
+            <h2>About Me - <span class="purple-text">Civil Engineering, CAD &amp; BIM</span></h2>
+            <p>
+                Civil Engineering diploma student with hands-on experience in architectural drafting, 3D BIM modeling, and residential site planning using AutoCAD, Revit, and 3ds Max. Skilled at translating design briefs into accurate floor plans, elevations, and photorealistic 3D visualizations, with a working foundation in C programming, HTML, and office productivity tools. Seeking an entry-level role in civil design, BIM modeling, or CAD drafting.
+            </p>
+            <div class="about-cta-wrapper">
+                <a href="portfolio_assets/Mahamad_Riyaz_Resume.pdf" target="_blank" rel="noopener noreferrer"
+                    class="btn-resume about-readme-btn" aria-label="Read Mahamad Riyaz’s resume">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Read My Resume</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="experience">
+        <h2 class="section-title">Education - <span class="purple-text">Academic Background</span></h2>
+        <br>
+        <div class="timeline">
+            <div class="timeline-line">
+                <div class="timeline-progress"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">01</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Department of Technical Education (DTE)</div>
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="company-logo" width="512"
+                        height="512" loading="lazy" decoding="async">
+                    <h3>Diploma in Civil Engineering</h3>
+                    <p style="text-align: left; padding: 10px 0;">Karnataka</p>
+                </div>
+                <div class="timeline-date">Expected 2027</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-number">02</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Karnataka State Board</div>
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="company-logo"
+                        width="512" height="512" loading="lazy" decoding="async">
+                    <h3>Class XII &amp; Class X</h3>
+                    <p style="text-align: left; padding: 10px 0;">Class XII — 2021<br>Class X — 2019<br>Karnataka</p>
+                </div>
+                <div class="timeline-date">2021 / 2019</div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="projects">
+        <h2 class="section-title">Academic Projects - <span class="purple-text">Drafting, Planning &amp; BIM</span></h2>
+        <br>
+        <div class="experience-grid">
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="autocad-residence">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">AutoCAD</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/autocad-residence/g-plus-2-rendered-elevation-thumb.webp" alt="G+2 front rendered elevation" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Planning, Elevation &amp; 3D Visualization of a G+2 Residential Building</h3>
+                <p>Developed complete architectural floor plans, elevations, and a detailed 3D model for a modern G+2 residential building using AutoCAD.<br><br>
+                    • Designed façades, balconies, windows, compound walls, and parking areas.<br>
+                    • Applied space-planning principles for efficient residential floor utilization.<br>
+                    • Generated photorealistic 3D renders and presentation views.<br>
+                    • Prepared construction-ready drawings and layout documentation aligned with standard building codes.<br><br>The available set shows ground, first and second floor plans, front elevations, and beam and column layouts.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">AutoCAD</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="autocad-complex">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">AutoCAD</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project Summary</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Site Planning &amp; 3D Modeling of a Residential Complex</h3>
+                <p>Planned and modeled a multi-unit residential complex, integrating individual building design with external site development.<br><br>
+                    • Designed compound walls and internal circulation roads.<br>
+                    • Planned landscape features and utility infrastructure.<br>
+                    • Produced detailed 3D representations for stakeholder visualization and project presentations.<br>
+                    • Applied AutoCAD drafting, master site planning, and residential infrastructure layout design.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">AutoCAD</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-township">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project Summary</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Smart Residential Township Modeling</h3>
+                <p>Developed a BIM-based 3D model of a residential township, coordinating structures with surrounding infrastructure.<br><br>
+                    • Designed residential blocks and internal road networks.<br>
+                    • Planned compound walls, landscaped zones, and shared utility spaces.<br>
+                    • Generated architectural elevations, sections, schedules, and 3D visualizations.<br>
+                    • Applied BIM workflows to improve project coordination and design accuracy.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-modern-residence">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-modern-residence/street-corner-render-thumb.webp" alt="Street-corner render" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>BIM-Based Design &amp; Visualization of a Modern G+2 Residential Building</h3>
+                <p>Developed a detailed parametric BIM model of a modern G+2 residential building.<br><br>
+                    • Modeled walls, floors, staircases, doors, windows, and terrace features.<br>
+                    • Created photorealistic 3D visualizations with landscaping, façade detailing, and exterior finishes.<br>
+                    • Generated floor plans, elevations, sections, and construction documentation.<br>
+                    • Optimized space utilization and architectural functionality.<br>
+                    • Applied parametric modeling and BIM-driven workflows to improve design accuracy and coordination.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-structural-frame">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-structural-frame/frame-and-foundations-thumb.webp" alt="Structural frame with foundations and level markers" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Structural Frame &amp; Foundation Study</h3>
+                <p>A structural modeling study showing foundations, columns, beams, and floor levels.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-office-plan">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-office-plan/office-layout-thumb.webp" alt="Office plan with room tags, grids, and stairs" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Office Floor Plan Study</h3>
+                <p>A dimensioned office floor plan with room tags, circulation, and stair cores.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-balcony-block">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-balcony-block/exterior-model-thumb.webp" alt="Exterior model with stacked balconies and roof railing" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Multi-storey Balcony Block</h3>
+                <p>A multi-storey exterior model showing stacked balconies, an entry stair, and a rooftop railing.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-recessed-balcony">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-recessed-balcony/exterior-model-thumb.webp" alt="Exterior model with recessed balconies" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Recessed Balcony Building Study</h3>
+                <p>A building model and corresponding elevation showing recessed balconies, repeated window bays, and level markers.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-room-layout">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-room-layout/room-plan-thumb.webp" alt="Colour-coded floor plan with room legend" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Color-coded Residential Floor Plan</h3>
+                <p>A residential floor plan showing room boundaries, labels, a color-coded room legend, and circulation.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-stacked-balconies">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-stacked-balconies/exterior-model-thumb.webp" alt="Exterior view with stacked balconies and roof access" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Residential Building with Stacked Balconies</h3>
+                <p>An exterior model showing repeated balcony bays, the side façade, and rooftop access.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-orange-residence">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-orange-residence/exterior-render-thumb.webp" alt="Rendered exterior with orange façade accents" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Residence with Central Entrance Stair</h3>
+                <p>An exterior model, front elevation, and render of a house with a central entrance stair and orange façade accents.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-terrace-house">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-terrace-house/terrace-render-thumb.webp" alt="Landscaped house with roof terrace" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Terrace House Model &amp; Documentation</h3>
+                <p>A house with a roof terrace, documented through an exterior render, a Revit model, two sections, and door and window schedules.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+            <!-- Academic project -->
+            <div class="experience-card" data-project="revit-glazed-office">
+                <div class="project-card-header">
+                    <div class="project-tag">
+                        <span class="tag-dot"></span>
+                        <span>Academic Project</span>
+                    </div>
+                    <div class="experience-date"></div>
+                </div>
+                <a class="project-mockup" href="#projectViewer" aria-haspopup="dialog">
+                    <div class="project-mockup-bar">
+                        <span class="mockup-dot red"></span>
+                        <span class="mockup-dot yellow"></span>
+                        <span class="mockup-dot green"></span>
+                        <span class="mockup-url">Autodesk Revit / BIM</span>
+                    </div>
+                    <div class="mockup-img-container">
+                        <img src="assets/projects/revit-glazed-office/glazed-corner-thumb.webp" alt="Glazed corner and parking exterior" data-project-cover
+                            class="mockup-img" loading="lazy" decoding="async">
+                        <div class="mockup-overlay">
+                            <span class="mockup-overlay-link">
+                                <span>View Project</span>
+                                <i class="fa-regular fa-images"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                <h3>Multi-storey Office Building Model</h3>
+                <p>A multi-storey office building with glazed façades, parking, furnished floor cutaways, and elevation views.</p>
+                <div class="project-tech-stack">
+                    <span class="tech-chip">Autodesk Revit</span>
+                    <span class="tech-chip">BIM</span>
+                </div>
+                <div class="project-links-wrapper">
+                    <a href="#projectViewer" aria-haspopup="dialog" class="project-btn primary-btn">View Project</a>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <br>
+
+    <section class="skills-section" id="skills">
+        <h2 class="section-title">Technical Skills - <span class="purple-text">Software, Design &amp; Productivity</span></h2>
+
+        <div class="skill-filters" id="skillFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="languages">Programming</button>
+            <button class="filter-btn" data-filter="frontend">CAD and BIM Software</button>
+            <button class="filter-btn" data-filter="backend">Civil Engineering and Design</button>
+            <button class="filter-btn" data-filter="tools">Productivity Tools</button>
+        </div>
+
+        <div class="skill-grid" id="skillGrid">
+
+            <div class="skill-card" data-category="frontend">
+                <i class="fa-solid fa-drafting-compass"></i>
+                <span>AutoCAD</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="fa-solid fa-building"></i>
+                <span>Autodesk Revit</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="fa-solid fa-cube"></i>
+                <span>3ds Max</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-drafting-compass"></i>
+                <span>Architectural Drafting</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-ruler-combined"></i>
+                <span>Floor Planning</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-building"></i>
+                <span>Architectural Elevations</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-cube"></i>
+                <span>3D Visualization</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-cubes"></i>
+                <span>BIM Modeling</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-map"></i>
+                <span>Site Planning</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-tree"></i>
+                <span>Landscape Planning</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-c-plain colored"></i>
+                <span>C Programming</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-html5-plain colored"></i>
+                <span>HTML</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-java-plain colored"></i>
+                <span>Core Java (Basics)</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-file-word"></i>
+                <span>Microsoft Word</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-file-excel"></i>
+                <span>Microsoft Excel</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-file-powerpoint"></i>
+                <span>Microsoft PowerPoint</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-database"></i>
+                <span>Microsoft Access</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-calculator"></i>
+                <span>Tally Prime</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="fa-solid fa-keyboard"></i>
+                <span>Kannada Nudi</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="certifications-section" id="certifications">
+        <h2 class="section-title">Certifications - <span class="purple-text">Training &amp; Achievement</span></h2>
+
+        <div class="cert-grid">
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""
+                        width="2000" height="1414" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Advanced Diploma in Computer Application</h3>
+                    <p>KEONICS · 1 year · Digitally signed 13 January 2025</p>
+                    <p>Certificate scan withheld for privacy.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                        alt="" width="1755" height="1240" loading="lazy"
+                        decoding="async">
+                    <div class="cert-overlay">
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Tally Prime Certification</h3>
+                    <p>3 months · Listed in résumé</p>
+                    <h3>Tally ERP-9 Level-1</h3>
+                    <p>KEONICS · 3 months · Digitally signed 22 January 2024</p>
+                    <p>Certificate scan withheld for privacy.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""
+                        width="3300" height="2550" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>AutoCAD Certification</h3>
+                    <p>1.5 Years</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""
+                        width="3300" height="2550" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Revit Certification</h3>
+                    <p>1.5 Years</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""
+                        width="3300" height="2550" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>3ds Max Certification</h3>
+                    <p>1.5 Years</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                        alt="" width="2481" height="1890" loading="lazy" decoding="async">
+                    <div class="cert-overlay">
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>National Cadet Corps (NCC) Certificate</h3>
+                    <p>Recognized for discipline, leadership training, and community service.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <section class="profiles-section" id="profiles">
+        <h2 class="section-title">Languages - <span class="purple-text">Read, Write and Speak</span></h2>
+        <div class="profile-header">
+            <div class="profile-img-main">
+                <img src="portfolio_assets/myphoto.png" alt="Mahamad Riyaz" width="1448" height="1086"
+                    loading="lazy" decoding="async">
+            </div>
+            <div class="profile-text">
+                <p class="purple-text">MR</p>
+            </div>
+        </div>
+
+        <div class="profiles-grid">
+
+            <a class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>English</h3>
+                    <p>Read, Write and Speak</p>
+                </div>
+            </a>
+
+            <a class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>Hindi</h3>
+                    <p>Read, Write and Speak</p>
+                </div>
+            </a>
+
+            <a class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>Kannada</h3>
+                    <p>Read, Write and Speak</p>
+                </div>
+            </a>
+
+            <a class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-language"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>Urdu</h3>
+                    <p>Read, Write and Speak</p>
+                </div>
+            </a>
+        </div>
+        <br>
+        <p class="profile-note"></p>
+    </section>
+
+    <br>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Get In Touch - <span class="purple-text">Ask Me Anything!</span></h2>
+            <h4 class="contact-note">Mahamad Riyaz<br>Naikal, Karnataka – 585319, India<br><a href="mailto:mahamadriyaz@gmail.com">mahamadriyaz@gmail.com</a> · <a href="tel:+917406003740">+91 7406003740</a></h4>
+            <div class="contact-card">
+                <form id="contactForm" class="contact-form">
+                    <!-- Anti-Spam Honeypot Field -->
+                    <div class="form-honeypot" style="display:none;" aria-hidden="true">
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="" autocomplete="name"
+                            maxlength="100">
+                        <label for="name">Name</label>
+                        <i class="fa-solid fa-user input-icon"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="" autocomplete="email"
+                            maxlength="100">
+                        <label for="email">Email</label>
+                        <i class="fa-solid fa-envelope input-icon"></i>
+                    </div>
+                    <div class="form-group form-group-select">
+                        <select id="purpose" name="purpose" required class="native-select-hidden" tabindex="-1"
+                            aria-hidden="true">
+                            <option value="" disabled selected hidden>Select the primary reason for reaching out...
+                            </option>
+                            <option value="Full-time / Internship Opportunity">Full-time / Internship Opportunity
+                            </option>
+                            <option value="Project Collaboration / Freelance">Project Collaboration / Freelance</option>
+                            <option value="Technical Advisory / Mentorship">Technical Advisory / Mentorship</option>
+                            <option value="Networking / Discussion">Networking / Discussion</option>
+                            <option value="Other Inquiries">Other Inquiries</option>
+                        </select>
+                        <div class="custom-select-wrapper" id="customPurposeDropdown" role="combobox"
+                            aria-haspopup="listbox" aria-expanded="false" tabindex="0">
+                            <div class="custom-select-trigger">
+                                <span class="custom-select-text placeholder">&nbsp;</span>
+                                <i class="fa-solid fa-chevron-down custom-select-arrow" aria-hidden="true"></i>
+                            </div>
+                            <ul class="custom-select-options" role="listbox">
+                                <li class="custom-select-option" role="option"
+                                    data-value="Full-time / Internship Opportunity">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Full-time / Internship Opportunity</span>
+                                </li>
+                                <li class="custom-select-option" role="option"
+                                    data-value="Project Collaboration / Freelance">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Project Collaboration / Freelance</span>
+                                </li>
+                                <li class="custom-select-option" role="option"
+                                    data-value="Technical Advisory / Mentorship">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Technical Advisory / Mentorship</span>
+                                </li>
+                                <li class="custom-select-option" role="option" data-value="Networking / Discussion">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Networking / Discussion</span>
+                                </li>
+                                <li class="custom-select-option" role="option" data-value="Other Inquiries">
+                                    <span class="option-indicator"></span>
+                                    <span class="option-text">Other Inquiries</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <label for="purpose">Purpose</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required placeholder=""
+                            maxlength="3000"></textarea>
+                        <label for="message">Message</label>
+                        <i class="fa-solid fa-comment input-icon"></i>
+                    </div>
+                    <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+                    <button type="submit" class="btn-resume btn-submit">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2 class="footer-logo">Mahamad<span class="purple-text">Riyaz</span></h2>
+                <p class="footer-tagline">CAD Design, BIM Modeling &amp; Architectural Drafting</p>
+            </div>
+
+            <ul class="footer-nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#profiles">Languages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="footer-socials">
+                <a href="tel:+917406003740" class="social-link linkedin"
+                    aria-label="Call Mahamad Riyaz"><i class="fa-solid fa-phone"></i></a>
+                <a href="#contact" class="social-link github"
+                    aria-label="Contact Mahamad Riyaz"><i class="fa-solid fa-location-dot"></i></a>
+                <a href="mailto:mahamadriyaz@gmail.com" target="_blank" class="social-link email" aria-label="Email"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mahamad Riyaz. All rights reserved.</p>
+            <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <div id="resumeModal" class="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+        <div class="resume-modal-content glass-card">
+            <button type="button" id="resumeBack" class="btn-resume">← Back to Portfolio</button>
+            <button class="close-modal" id="closeResumeBtn" aria-label="Close resume modal"><i
+                    class="fa-solid fa-xmark"></i></button>
+            <h2 id="resumeModalTitle" style="margin-bottom: 20px;">My Resume - <span class="purple-text">On
+                    Paper!</span></h2>
+            <div class="resume-iframe-container">
+                <iframe src="portfolio_assets/Mahamad_Riyaz_Resume.pdf" title="Mahamad Riyaz Resume" width="100%"
+                    height="100%" style="border: none;"></iframe>
+            </div>
+            <div class="resume-modal-actions"
+                style="margin-top: 18px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                <a href="portfolio_assets/Mahamad_Riyaz_Resume.pdf" target="_blank" download class="btn-resume">
+                    <i class="fa-solid fa-download"></i> Download PDF
+                </a>
+                <a href="portfolio_assets/Mahamad_Riyaz_Resume.pdf" target="_blank" rel="noopener noreferrer"
+                    class="btn-resume">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <dialog id="projectViewer" class="resume-modal show project-viewer" aria-labelledby="projectViewerTitle">
+        <div class="resume-modal-content glass-card">
+            <header class="project-viewer-header">
+                <button type="button" class="btn-resume" id="projectBack" autofocus>← Back to Portfolio</button>
+                <h2 id="projectViewerTitle"></h2>
+                <button type="button" class="close-modal" aria-label="Close project">×</button>
+            </header>
+            <div class="project-viewer-body" id="projectDetails">
+                <section id="projectGallery" aria-label="Project gallery">
+                    <div class="project-image-stage" tabindex="0" aria-label="Image preview. Drag to pan when zoomed.">
+                        <img id="projectViewerImage" alt="" draggable="false">
+                    </div>
+                    <div class="project-viewer-controls">
+                        <button class="btn-resume" type="button" id="projectPrevious">Previous</button>
+                        <button class="btn-resume" type="button" id="projectNext">Next</button>
+                        <button class="btn-resume" type="button" id="projectZoomIn">Zoom In</button>
+                        <button class="btn-resume" type="button" id="projectZoomOut">Zoom Out</button>
+                        <button class="btn-resume" type="button" id="projectZoomReset">Reset Zoom</button>
+                        <a class="btn-resume" id="projectOriginal" target="_blank" rel="noopener">Open full size</a>
+                    </div>
+                    <p id="projectViewerCounter" aria-live="polite"></p>
+                    <div id="projectThumbnails" class="project-thumbnails" aria-label="Choose an image"></div>
+                </section>
+                <div class="project-viewer-text">
+                    <p id="projectViewerTools"></p>
+                    <p id="projectViewerDescription"></p>
+                </div>
+                <p id="projectNoAssets" hidden>Supporting project images and drawings are unavailable.</p>
+                <section id="projectDrawings" aria-labelledby="projectDrawingsTitle" hidden>
+                    <h3 id="projectDrawingsTitle">PDF Drawings</h3>
+                    <ul></ul>
+                </section>
+            </div>
+            <section class="project-viewer-body project-document" id="projectDocument" aria-labelledby="projectDocumentTitle" hidden>
+                <h3 id="projectDocumentTitle"></h3>
+                <div class="project-viewer-controls">
+                    <button type="button" class="btn-resume" id="projectDocumentBack">Back to Project</button>
+                    <a class="btn-resume" id="projectDocumentOpen" target="_blank" rel="noopener">Open in New Tab</a>
+                    <a class="btn-resume" id="projectDocumentDownload" download>Download PDF</a>
+                </div>
+                <iframe id="projectDocumentFrame" title="PDF drawing preview"></iframe>
+            </section>
+        </div>
+    </dialog>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="3d_background.js"></script>
+    <script src="script.js"></script>
+    <script id="projectAssets" type="application/json">
+{
+  "autocad-residence": {
+    "images": [
+      {
+        "src": "assets/projects/autocad-residence/g-plus-2-rendered-elevation.png",
+        "thumb": "assets/projects/autocad-residence/g-plus-2-rendered-elevation-thumb.webp",
+        "label": "G+2 front rendered elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/ground-floor-working-plan.png",
+        "thumb": "assets/projects/autocad-residence/ground-floor-working-plan-thumb.webp",
+        "label": "Ground-floor working plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/ground-floor-furniture-and-landscape.png",
+        "thumb": "assets/projects/autocad-residence/ground-floor-furniture-and-landscape-thumb.webp",
+        "label": "Ground-floor furniture and landscape plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/ground-floor-front-elevation.png",
+        "thumb": "assets/projects/autocad-residence/ground-floor-front-elevation-thumb.webp",
+        "label": "Ground-floor front elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/first-floor-working-plan.png",
+        "thumb": "assets/projects/autocad-residence/first-floor-working-plan-thumb.webp",
+        "label": "First-floor working plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/first-floor-furniture-plan.png",
+        "thumb": "assets/projects/autocad-residence/first-floor-furniture-plan-thumb.webp",
+        "label": "First-floor furniture plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/first-floor-front-elevation.png",
+        "thumb": "assets/projects/autocad-residence/first-floor-front-elevation-thumb.webp",
+        "label": "First-floor front elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/second-floor-plans.png",
+        "thumb": "assets/projects/autocad-residence/second-floor-plans-thumb.webp",
+        "label": "Second-floor furniture and working plans"
+      },
+      {
+        "src": "assets/projects/autocad-residence/second-floor-front-elevation.png",
+        "thumb": "assets/projects/autocad-residence/second-floor-front-elevation-thumb.webp",
+        "label": "Second-floor front elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/g-plus-2-working-elevation.png",
+        "thumb": "assets/projects/autocad-residence/g-plus-2-working-elevation-thumb.webp",
+        "label": "G+2 front working elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/beam-plan.png",
+        "thumb": "assets/projects/autocad-residence/beam-plan-thumb.webp",
+        "label": "Beam layout and reinforcement schedule"
+      },
+      {
+        "src": "assets/projects/autocad-residence/column-plan.png",
+        "thumb": "assets/projects/autocad-residence/column-plan-thumb.webp",
+        "label": "Column layout and schedule"
+      }
+    ],
+    "drawings": [
+      {
+        "src": "assets/projects/autocad-residence/ground-floor-working-plan.pdf",
+        "label": "Ground-floor working plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/ground-floor-furniture-and-landscape.pdf",
+        "label": "Ground-floor furniture and landscape plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/ground-floor-front-elevation.pdf",
+        "label": "Ground-floor front elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/first-floor-working-plan.pdf",
+        "label": "First-floor working plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/first-floor-furniture-plan.pdf",
+        "label": "First-floor furniture plan"
+      },
+      {
+        "src": "assets/projects/autocad-residence/first-floor-front-elevation.pdf",
+        "label": "First-floor front elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/second-floor-plans.pdf",
+        "label": "Second-floor furniture and working plans"
+      },
+      {
+        "src": "assets/projects/autocad-residence/second-floor-front-elevation.pdf",
+        "label": "Second-floor front elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/g-plus-2-working-elevation.pdf",
+        "label": "G+2 front working elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/g-plus-2-rendered-elevation.pdf",
+        "label": "G+2 front rendered elevation"
+      },
+      {
+        "src": "assets/projects/autocad-residence/beam-plan.pdf",
+        "label": "Beam layout and reinforcement schedule"
+      },
+      {
+        "src": "assets/projects/autocad-residence/column-plan.pdf",
+        "label": "Column layout and schedule"
+      }
+    ]
+  },
+  "autocad-complex": {
+    "images": [],
+    "drawings": []
+  },
+  "revit-township": {
+    "images": [],
+    "drawings": []
+  },
+  "revit-modern-residence": {
+    "images": [
+      {
+        "src": "assets/projects/revit-modern-residence/street-corner-render.jpg",
+        "thumb": "assets/projects/revit-modern-residence/street-corner-render-thumb.webp",
+        "label": "Street-corner render"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/alternate-materials-render.jpg",
+        "thumb": "assets/projects/revit-modern-residence/alternate-materials-render-thumb.webp",
+        "label": "Alternate exterior materials render"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/long-side-render.jpg",
+        "thumb": "assets/projects/revit-modern-residence/long-side-render-thumb.webp",
+        "label": "Long-side rendered elevation"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/short-side-render.jpg",
+        "thumb": "assets/projects/revit-modern-residence/short-side-render-thumb.webp",
+        "label": "Short-side rendered elevation"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/street-corner-model.png",
+        "thumb": "assets/projects/revit-modern-residence/street-corner-model-thumb.webp",
+        "label": "Street-corner Revit model"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/long-side-model.png",
+        "thumb": "assets/projects/revit-modern-residence/long-side-model-thumb.webp",
+        "label": "Long-side Revit model"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/short-side-elevation.png",
+        "thumb": "assets/projects/revit-modern-residence/short-side-elevation-thumb.webp",
+        "label": "Short-side elevation with level markers"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/long-side-elevation.png",
+        "thumb": "assets/projects/revit-modern-residence/long-side-elevation-thumb.webp",
+        "label": "Long-side elevation with level markers"
+      },
+      {
+        "src": "assets/projects/revit-modern-residence/side-elevation.png",
+        "thumb": "assets/projects/revit-modern-residence/side-elevation-thumb.webp",
+        "label": "Side elevation with slab and level markers"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-structural-frame": {
+    "images": [
+      {
+        "src": "assets/projects/revit-structural-frame/frame-and-foundations.png",
+        "thumb": "assets/projects/revit-structural-frame/frame-and-foundations-thumb.webp",
+        "label": "Structural frame with foundations and level markers"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-office-plan": {
+    "images": [
+      {
+        "src": "assets/projects/revit-office-plan/office-layout.png",
+        "thumb": "assets/projects/revit-office-plan/office-layout-thumb.webp",
+        "label": "Office plan with room tags, grids, and stairs"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-balcony-block": {
+    "images": [
+      {
+        "src": "assets/projects/revit-balcony-block/exterior-model.png",
+        "thumb": "assets/projects/revit-balcony-block/exterior-model-thumb.webp",
+        "label": "Exterior model with stacked balconies and roof railing"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-recessed-balcony": {
+    "images": [
+      {
+        "src": "assets/projects/revit-recessed-balcony/exterior-model.png",
+        "thumb": "assets/projects/revit-recessed-balcony/exterior-model-thumb.webp",
+        "label": "Exterior model with recessed balconies"
+      },
+      {
+        "src": "assets/projects/revit-recessed-balcony/building-elevation.png",
+        "thumb": "assets/projects/revit-recessed-balcony/building-elevation-thumb.webp",
+        "label": "Building elevation with grids and levels"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-room-layout": {
+    "images": [
+      {
+        "src": "assets/projects/revit-room-layout/room-plan.png",
+        "thumb": "assets/projects/revit-room-layout/room-plan-thumb.webp",
+        "label": "Colour-coded floor plan with room legend"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-orange-residence": {
+    "images": [
+      {
+        "src": "assets/projects/revit-orange-residence/exterior-render.jpg",
+        "thumb": "assets/projects/revit-orange-residence/exterior-render-thumb.webp",
+        "label": "Rendered exterior with orange façade accents"
+      },
+      {
+        "src": "assets/projects/revit-orange-residence/exterior-model.png",
+        "thumb": "assets/projects/revit-orange-residence/exterior-model-thumb.webp",
+        "label": "Exterior model with central entrance stair"
+      },
+      {
+        "src": "assets/projects/revit-orange-residence/front-elevation.png",
+        "thumb": "assets/projects/revit-orange-residence/front-elevation-thumb.webp",
+        "label": "Front elevation with level markers"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-terrace-house": {
+    "images": [
+      {
+        "src": "assets/projects/revit-terrace-house/terrace-render.jpg",
+        "thumb": "assets/projects/revit-terrace-house/terrace-render-thumb.webp",
+        "label": "Landscaped house with roof terrace"
+      },
+      {
+        "src": "assets/projects/revit-terrace-house/terrace-model.png",
+        "thumb": "assets/projects/revit-terrace-house/terrace-model-thumb.webp",
+        "label": "3D model with terrace and surrounding ground"
+      },
+      {
+        "src": "assets/projects/revit-terrace-house/building-section-1.png",
+        "thumb": "assets/projects/revit-terrace-house/building-section-1-thumb.webp",
+        "label": "First building section"
+      },
+      {
+        "src": "assets/projects/revit-terrace-house/building-section-2.png",
+        "thumb": "assets/projects/revit-terrace-house/building-section-2-thumb.webp",
+        "label": "Second building section"
+      },
+      {
+        "src": "assets/projects/revit-terrace-house/door-schedule.png",
+        "thumb": "assets/projects/revit-terrace-house/door-schedule-thumb.webp",
+        "label": "Door schedule"
+      },
+      {
+        "src": "assets/projects/revit-terrace-house/window-schedule.png",
+        "thumb": "assets/projects/revit-terrace-house/window-schedule-thumb.webp",
+        "label": "Window schedule"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-glazed-office": {
+    "images": [
+      {
+        "src": "assets/projects/revit-glazed-office/glazed-corner.png",
+        "thumb": "assets/projects/revit-glazed-office/glazed-corner-thumb.webp",
+        "label": "Glazed corner and parking exterior"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/stair-tower.png",
+        "thumb": "assets/projects/revit-glazed-office/stair-tower-thumb.webp",
+        "label": "Stair tower exterior"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/glazed-side.png",
+        "thumb": "assets/projects/revit-glazed-office/glazed-side-thumb.webp",
+        "label": "Glazed side exterior"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/rear-exterior.png",
+        "thumb": "assets/projects/revit-glazed-office/rear-exterior-thumb.webp",
+        "label": "Rear exterior and stair tower"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/glazed-perspective.png",
+        "thumb": "assets/projects/revit-glazed-office/glazed-perspective-thumb.webp",
+        "label": "Glazed elevation perspective"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/front-corner.png",
+        "thumb": "assets/projects/revit-glazed-office/front-corner-thumb.webp",
+        "label": "Front corner perspective"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/ground-cutaway.png",
+        "thumb": "assets/projects/revit-glazed-office/ground-cutaway-thumb.webp",
+        "label": "Ground-level office cutaway and parking"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/ground-cutaway-alternate.png",
+        "thumb": "assets/projects/revit-glazed-office/ground-cutaway-alternate-thumb.webp",
+        "label": "Alternate ground-level cutaway"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/office-cutaway-front.png",
+        "thumb": "assets/projects/revit-glazed-office/office-cutaway-front-thumb.webp",
+        "label": "Office floor cutaway from front corner"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/office-cutaway-wide.png",
+        "thumb": "assets/projects/revit-glazed-office/office-cutaway-wide-thumb.webp",
+        "label": "Office floor cutaway from a wider angle"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/office-cutaway-parking.png",
+        "thumb": "assets/projects/revit-glazed-office/office-cutaway-parking-thumb.webp",
+        "label": "Office floor cutaway from parking side"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/office-cutaway-stairs.png",
+        "thumb": "assets/projects/revit-glazed-office/office-cutaway-stairs-thumb.webp",
+        "label": "Office floor cutaway showing stair core"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/open-seating.png",
+        "thumb": "assets/projects/revit-glazed-office/open-seating-thumb.webp",
+        "label": "Cutaway with open seating"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/open-seating-stairs.png",
+        "thumb": "assets/projects/revit-glazed-office/open-seating-stairs-thumb.webp",
+        "label": "Open seating cutaway from stair-tower side"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/upper-level-seating.png",
+        "thumb": "assets/projects/revit-glazed-office/upper-level-seating-thumb.webp",
+        "label": "Upper-level cutaway with round tables"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/upper-level-alternate.png",
+        "thumb": "assets/projects/revit-glazed-office/upper-level-alternate-thumb.webp",
+        "label": "Alternate upper-level cutaway"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/glazing-detail.png",
+        "thumb": "assets/projects/revit-glazed-office/glazing-detail-thumb.webp",
+        "label": "Close view of glazed façade"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/glazed-elevation.png",
+        "thumb": "assets/projects/revit-glazed-office/glazed-elevation-thumb.webp",
+        "label": "Glazed façade elevation"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/window-bay-elevation.png",
+        "thumb": "assets/projects/revit-glazed-office/window-bay-elevation-thumb.webp",
+        "label": "Window-bay elevation"
+      },
+      {
+        "src": "assets/projects/revit-glazed-office/window-bay-elevation-earlier.png",
+        "thumb": "assets/projects/revit-glazed-office/window-bay-elevation-earlier-thumb.webp",
+        "label": "Earlier window-bay elevation view"
+      }
+    ],
+    "drawings": []
+  },
+  "revit-stacked-balconies": {
+    "images": [
+      {
+        "src": "assets/projects/revit-stacked-balconies/exterior-model.png",
+        "thumb": "assets/projects/revit-stacked-balconies/exterior-model-thumb.webp",
+        "label": "Exterior view with stacked balconies and roof access"
+      }
+    ],
+    "drawings": []
+  }
+}
+    </script>
+    <script src="project-viewer.js" defer></script>
+
+    <!-- Schema.org Multi-Entity Graph (SEO, GEO & AEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "#person",
+          "name": "Mahamad Riyaz",
+          "alternateName": [
+            "MR"
+          ],
+          "jobTitle": "Civil Engineering Diploma Student",
+          "description": "Civil Engineering diploma student with hands-on experience in architectural drafting, 3D BIM modeling, and residential site planning using AutoCAD, Revit, and 3ds Max. Skilled at translating design briefs into accurate floor plans, elevations, and photorealistic 3D visualizations, with a working foundation in C programming, HTML, and office productivity tools. Seeking an entry-level role in civil design, BIM modeling, or CAD drafting.",
+          "email": "mailto:mahamadriyaz@gmail.com",
+          "telephone": "+917406003740",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Naikal",
+            "addressRegion": "Karnataka",
+            "postalCode": "585319",
+            "addressCountry": "IN"
+          },
+          "knowsAbout": [
+            "AutoCAD",
+            "Autodesk Revit",
+            "3ds Max",
+            "Architectural Drafting",
+            "Floor Planning",
+            "Architectural Elevations",
+            "3D Visualization",
+            "BIM Modeling",
+            "Site Planning",
+            "Landscape Planning",
+            "C Programming",
+            "HTML",
+            "Core Java (Basics)",
+            "Microsoft Word",
+            "Microsoft Excel",
+            "Microsoft PowerPoint",
+            "Microsoft Access",
+            "Tally Prime",
+            "Kannada Nudi"
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Kannada",
+            "Urdu"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "#website",
+          "name": "Mahamad Riyaz | Civil Engineering, CAD & BIM Portfolio",
+          "description": "Portfolio of Mahamad Riyaz, a Civil Engineering diploma student specializing in AutoCAD, Autodesk Revit, BIM modeling, architectural drafting, residential planning, and 3D visualization.",
+          "author": {
+            "@id": "#person"
+          },
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "ItemList",
+          "@id": "#projects",
+          "name": "Academic Projects by Mahamad Riyaz",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Planning, Elevation & 3D Visualization of a G+2 Residential Building",
+                "description": "Developed complete architectural floor plans, elevations, and a detailed 3D model for a modern G+2 residential building using AutoCAD.",
+                "keywords": [
+                  "AutoCAD"
+                ]
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Site Planning & 3D Modeling of a Residential Complex",
+                "description": "Planned and modeled a multi-unit residential complex, integrating individual building design with external site development.",
+                "keywords": [
+                  "AutoCAD"
+                ]
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "Smart Residential Township Modeling",
+                "description": "Developed a BIM-based 3D model of a residential township, coordinating structures with surrounding infrastructure.",
+                "keywords": [
+                  "Autodesk Revit"
+                ]
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "CreativeWork",
+                "name": "BIM-Based Design & Visualization of a Modern G+2 Residential Building",
+                "description": "Developed a detailed parametric BIM model of a modern G+2 residential building.",
+                "keywords": [
+                  "Autodesk Revit",
+                  "BIM"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Mahamad Riyaz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Civil Engineering diploma student with hands-on experience in architectural drafting, 3D BIM modeling, and residential site planning using AutoCAD, Revit, and 3ds Max. Skilled at translating design briefs into accurate floor plans, elevations, and photorealistic 3D visualizations, with a working foundation in C programming, HTML, and office productivity tools. Seeking an entry-level role in civil design, BIM modeling, or CAD drafting."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What academic projects has Mahamad Riyaz completed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Projects include Planning, Elevation & 3D Visualization of a G+2 Residential Building; Site Planning & 3D Modeling of a Residential Complex; Smart Residential Township Modeling; BIM-Based Design & Visualization of a Modern G+2 Residential Building."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What technical skills does Mahamad Riyaz use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "AutoCAD, Autodesk Revit, 3ds Max, Architectural Drafting, Floor Planning, Architectural Elevations, 3D Visualization, BIM Modeling, Site Planning, Landscape Planning, C Programming, HTML, Core Java (Basics), Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Microsoft Access, Tally Prime, Kannada Nudi."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Mahamad Riyaz studying?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mahamad Riyaz is pursuing a Diploma in Civil Engineering through the Department of Technical Education (DTE), Karnataka, with expected graduation in 2027."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact Mahamad Riyaz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Email mahamadriyaz@gmail.com, call +91 7406003740, or use the portfolio contact form."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</body>
+
+</html>
