@@ -158,7 +158,7 @@ Portfolio_Website/
    Create a `.env` file in the root directory:
    ```env
    RESEND_API_KEY=your_resend_api_key_here
-   RECEIVER_EMAIL=mahamadriyaz@gmail.com
+   RECEIVER_EMAIL=mahamadriyaz7@gmail.com
    ```
 
 3. **Run locally:**
