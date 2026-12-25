@@ -2,6 +2,51 @@
     cursor: pointer;
 }
 
+.cert-item .cert-img-wrapper {
+    display: grid;
+    place-items: center;
+}
+
+.cert-item .cert-overlay-link {
+    opacity: 1;
+    transform: none;
+    cursor: pointer;
+}
+
+.cert-item .cert-img-wrapper img {
+    position: absolute;
+    inset: 0;
+    object-fit: contain;
+}
+
+.cert-item .cert-img-wrapper:has(img) .cert-overlay-link {
+    background: rgba(11, 11, 11, 0.9);
+    align-self: end;
+    margin-bottom: 12px;
+}
+
+#certificateDetails > img {
+    display: block;
+    width: 100%;
+    height: min(60dvh, 125vw);
+    object-fit: contain;
+}
+
+.cert-item:focus-within {
+    outline: 2px solid var(--accent-purple);
+    outline-offset: 3px;
+}
+
+.project-viewer .resume-modal-content:has(#certificateDetails:not([hidden])) {
+    height: auto;
+    max-height: calc(100dvh - 24px);
+}
+
+#certificateDetails .cert-info {
+    border-radius: 14px;
+    gap: 8px;
+}
+
 .mockup-img[data-project-cover] {
     object-fit: contain;
 }

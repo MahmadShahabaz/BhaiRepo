@@ -10,6 +10,8 @@ const zoomOut = document.getElementById('projectZoomOut');
 const resetZoom = document.getElementById('projectZoomReset');
 const drawingSection = document.getElementById('projectDrawings');
 const projectDetails = document.getElementById('projectDetails');
+const certificateDetails = document.getElementById('certificateDetails');
+const closeButton = projectViewer.querySelector('.close-modal');
 const documentView = document.getElementById('projectDocument');
 const documentFrame = document.getElementById('projectDocumentFrame');
 const documentBack = document.getElementById('projectDocumentBack');
@@ -64,11 +66,19 @@ function drawingLink(label, source, download) {
     return link;
 }
 
+function openViewer(trigger, title, isCertificate) {
+    returnFocus = trigger;
+    returnScroll = window.scrollY;
+    document.getElementById('projectViewerTitle').textContent = title;
+    closeButton.setAttribute('aria-label', isCertificate ? 'Close certificate' : 'Close project');
+    projectDetails.hidden = isCertificate;
+    certificateDetails.hidden = !isCertificate;
+    projectViewer.showModal();
+    (isCertificate ? certificateDetails : projectDetails).scrollTop = 0;
+}
+
 function openProject(card, trigger) {
     const project = projectAssets[card.dataset.project];
-    returnFocus = trigger ?? card.querySelector('.project-mockup');
-    returnScroll = window.scrollY;
-    document.getElementById('projectViewerTitle').textContent = card.querySelector('h3').textContent;
     document.getElementById('projectViewerDescription').replaceChildren(
         ...Array.from(card.querySelector('p').childNodes, node => node.cloneNode(true))
     );
@@ -108,8 +118,7 @@ function openProject(card, trigger) {
         return row;
     }));
 
-    projectViewer.showModal();
-    projectDetails.scrollTop = 0;
+    openViewer(trigger ?? card.querySelector('.project-mockup'), card.querySelector('h3').textContent, false);
     if (currentImages.length) showProjectImage(0);
 }
 
@@ -122,6 +131,48 @@ document.getElementById('projects').addEventListener('click', event => {
     openProject(card, link);
 });
 
+const certificates = document.getElementById('certifications');
+const localPreview = location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+if (localPreview) {
+    for (const card of certificates.querySelectorAll('[data-certificate]')) {
+        const path = `portfolio_assets/certificates/${card.dataset.certificate}`;
+        const preview = new Image();
+        preview.alt = '';
+        preview.onload = () => {
+            card.querySelector('.cert-img-wrapper').prepend(preview);
+            card.querySelector('.certificate-privacy').hidden = true;
+            card.querySelector('button span').textContent = 'View certificate';
+        };
+        preview.src = `${path}-thumb.webp`;
+    }
+}
+
+certificates.addEventListener('click', event => {
+    const card = event.target.closest('.cert-item');
+    if (!card) return;
+    const info = card.querySelector('.cert-info').cloneNode(true);
+    const headings = info.querySelectorAll('h3');
+    const title = headings.length === 1 ? headings[0].textContent : 'Tally Certifications';
+    if (headings.length === 1) headings[0].remove();
+    const holder = document.createElement('h3');
+    holder.textContent = document.querySelector('meta[name="author"]').content;
+    info.prepend(holder);
+    certificateDetails.replaceChildren(info);
+    if (card.querySelector('.cert-img-wrapper img')) {
+        const path = `portfolio_assets/certificates/${card.dataset.certificate}.jpeg`;
+        const image = new Image();
+        image.src = path;
+        image.alt = `${headings[headings.length - 1].textContent} certificate`;
+        const fullSize = drawingLink('Open full size', path, false);
+        const download = drawingLink('Download certificate', path, true);
+        const controls = document.createElement('div');
+        controls.className = 'project-viewer-controls';
+        controls.append(fullSize, download);
+        certificateDetails.prepend(image, controls);
+    }
+    openViewer(card.querySelector('button'), title, true);
+});
+
 function openDrawing(drawing) {
     document.getElementById('projectDocumentTitle').textContent = drawing.label;
     document.getElementById('projectDocumentOpen').href = drawing.src;
@@ -129,7 +180,7 @@ function openDrawing(drawing) {
     documentFrame.src = drawing.src;
     documentFrame.title = `${drawing.label} PDF preview`;
     projectViewer.setAttribute('aria-labelledby', 'projectDocumentTitle');
-    projectViewer.querySelector('.close-modal').setAttribute('aria-label', 'Close PDF preview');
+    closeButton.setAttribute('aria-label', 'Close PDF preview');
     projectDetails.style.visibility = 'hidden';
     documentView.hidden = false;
     documentBack.focus();
@@ -140,7 +191,7 @@ function closeDrawing() {
     portfolioBack.focus({ preventScroll: true });
     documentView.hidden = true;
     projectViewer.setAttribute('aria-labelledby', 'projectViewerTitle');
-    projectViewer.querySelector('.close-modal').setAttribute('aria-label', 'Close project');
+    closeButton.setAttribute('aria-label', 'Close project');
 }
 
 function paintProjectImage() {
@@ -240,7 +291,7 @@ function closeActiveView() {
 
 portfolioBack.addEventListener('click', () => projectViewer.close());
 documentBack.addEventListener('click', closeDrawing);
-projectViewer.querySelector('.close-modal').addEventListener('click', closeActiveView);
+closeButton.addEventListener('click', closeActiveView);
 projectViewer.addEventListener('cancel', event => {
     if (!documentView.hidden || zoomIndex) {
         event.preventDefault();
@@ -257,7 +308,9 @@ projectViewer.addEventListener('close', () => {
     setProjectZoom(0);
     swipeStart = null;
     galleryImage.removeAttribute('src');
+    currentImages = [];
     thumbnails.replaceChildren();
+    certificateDetails.replaceChildren();
     returnFocus?.focus({ preventScroll: true });
     window.scrollTo({ top: returnScroll, behavior: 'instant' });
     returnFocus = null;

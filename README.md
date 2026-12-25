@@ -89,9 +89,11 @@ Located in `api/submit.js`:
 | Project | Technology |
 | :--- | :--- |
 | **Planning, Elevation & 3D Visualization of a G+2 Residential Building** | AutoCAD |
-| **Site Planning & 3D Modeling of a Residential Complex** | AutoCAD |
+| **G+2 Residential Building - Complete 2D Architectural & Structural Drafting Set** | AutoCAD |
 | **Smart Residential Township Modeling** | Autodesk Revit |
 | **BIM-Based Design & Visualization of a Modern G+2 Residential Building** | Autodesk Revit, BIM |
+| **G+2 Building - 3D Architectural & Structural BIM Model** | Autodesk Revit, BIM |
+| **Multi-Storey Office Building - Structural BIM Framing & Elevation Drawings** | Autodesk Revit, BIM |
 
 
 ---
