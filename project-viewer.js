@@ -132,21 +132,6 @@ document.getElementById('projects').addEventListener('click', event => {
 });
 
 const certificates = document.getElementById('certifications');
-const localPreview = location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
-if (localPreview) {
-    for (const card of certificates.querySelectorAll('[data-certificate]')) {
-        const path = `portfolio_assets/certificates/${card.dataset.certificate}`;
-        const preview = new Image();
-        preview.alt = '';
-        preview.onload = () => {
-            card.querySelector('.cert-img-wrapper').prepend(preview);
-            card.querySelector('.certificate-privacy').hidden = true;
-            card.querySelector('button span').textContent = 'View certificate';
-        };
-        preview.src = `${path}-thumb.webp`;
-    }
-}
-
 certificates.addEventListener('click', event => {
     const card = event.target.closest('.cert-item');
     if (!card) return;
@@ -158,8 +143,8 @@ certificates.addEventListener('click', event => {
     holder.textContent = document.querySelector('meta[name="author"]').content;
     info.prepend(holder);
     certificateDetails.replaceChildren(info);
-    if (card.querySelector('.cert-img-wrapper img')) {
-        const path = `portfolio_assets/certificates/${card.dataset.certificate}.jpeg`;
+    if (card.dataset.certificate) {
+        const path = card.dataset.certificate;
         const image = new Image();
         image.src = path;
         image.alt = `${headings[headings.length - 1].textContent} certificate`;

@@ -176,7 +176,7 @@ Portfolio_Website/
 4. **Access the application:**
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-The production build uses `npm run build` to stage the public site in `dist/`. Keep the original certificate PDF in the local asset folder. Only the public project copies and résumé are included in the build.
+The production build uses `npm run build` to stage the public site in `dist/`. It includes the project galleries, certificate JPEGs and thumbnails, résumé, and profile photo. Keep the original combined certificate PDF in the local asset folder.
 
 ---
 

@@ -33,12 +33,12 @@ Both pages of the combined PDF name Mahamad Riyaz and identify Karnataka State E
 | 1 | Advanced Diploma in Computer Application | 7 September 2023 to 1 September 2024, approximately one year | 13 January 2025 |
 | 2 | Tally ERP-9 Level-1 | 3 October 2023 to 1 January 2024, approximately three months | 22 January 2024 |
 
-The résumé lists Tally Prime separately. No supporting file was found for Tally Prime, AutoCAD, Revit, 3ds Max, or NCC. Their existing text remains in the certifications section. The two KEONICS scans contain a portrait, registration and certificate identifiers, and verification QR codes. The original combined PDF remains local and is excluded from the public build. Certificate previews and download links are withheld pending approval or publication-safe copies.
+The résumé lists Tally Prime separately. Tally Prime, AutoCAD, Revit, and 3ds Max have text entries. The ADCA and Tally ERP-9 Level-1 JPEGs and thumbnails are available in the certificate viewer. The original combined PDF remains local.
 
 ## Implementation and validation
 
 - Updated `index.html` with media, project details, and verified certificate text. Added `project-viewer.js` and `project-viewer.css` for the gallery. The existing stylesheet, animation scripts, 3D background, and contact endpoint were preserved.
 - Added public copies in `assets/projects/` and updated `package.json`, `build.js`, `vercel.json`, `.vercelignore`, `.gitignore`, and `README.md` so the public build stages only the portfolio and approved assets. No dependencies were added.
-- `npm test` and `npm run build` passed. Asset checks verified image decoding and thumbnail aspect ratios, full-resolution source hashes, and byte-identical PDF copies. The production output excluded private scans and legacy assets.
+- `npm test` and `npm run build` passed. Asset checks verified image decoding and thumbnail aspect ratios, full-resolution source hashes, and byte-identical PDF copies. The production output excludes the original certificate PDF and legacy assets.
 - Chrome checks against a local HTTP server covered desktop and mobile cards, galleries, keyboard and thumbnail navigation, zoom, PDF open and download, and Escape with focus restoration. CDN-dependent animations and live contact delivery were outside the local verification. No Vercel deployment was performed.
 - The source folder has no Git metadata. An index comparison against the pre-edit copy was used for the whitespace check.
