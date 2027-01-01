@@ -9,6 +9,7 @@ The portfolio contains 13 cards, including one résumé entry without matching m
 | Portfolio entry | Source images | Source PDFs |
 | --- | --- | --- |
 | Planning, Elevation & 3D Visualization of a G+2 Residential Building | CADD `1.png` through `12.png`. Ground, first and second floor plans, landscape and furniture plan, front elevations, beam plan and column plan. The rendered elevation is the cover. | CADD `1.pdf` through `12.pdf`, paired by sheet with plots preserved byte for byte. |
+| 25' × 50' Modern 2BHK Residential Building | 7 images, in source order |
 | G+2 Residential Building - Complete 2D Architectural & Structural Drafting Set (AutoCAD) | 12 JPEG sheets in the G2 folder, ordered from the ground-floor working plan through the column center-line plan. | None |
 | Smart Residential Township Modeling | Résumé entry. The supplied Revit views show individual buildings, office floors or modeling studies. A township or site-wide model has no verified media. | None verified |
 | BIM-Based Design & Visualization of a Modern G+2 Residential Building | All nine Revit `05` views. Four renders, two model views, and three elevations. | None |

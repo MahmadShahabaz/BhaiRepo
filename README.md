@@ -89,6 +89,7 @@ Located in `api/submit.js`:
 | Project | Technology |
 | :--- | :--- |
 | **Planning, Elevation & 3D Visualization of a G+2 Residential Building** | AutoCAD |
+| **25' × 50' Modern 2BHK Residential Building** | AutoCAD, Autodesk Revit |
 | **G+2 Residential Building - Complete 2D Architectural & Structural Drafting Set** | AutoCAD |
 | **Multi-Storey Office Building - Structural BIM Framing & Elevation Drawings** | Autodesk Revit, BIM |
 | **BIM-Based Design & Visualization of a Modern G+2 Residential Building** | Autodesk Revit, BIM |
